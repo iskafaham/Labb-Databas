@@ -17,7 +17,7 @@ public class Main extends Application {
 
         // Skapar modellen med vår riktiga databas
         IBooksDb booksDb = new BooksDbPostgreSQLImpl(
-                "books_app", "abbemohamed05");
+                "books_app", "");
 
         // Ansluter till databasen
         booksDb.connect();
